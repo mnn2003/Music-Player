@@ -208,4 +208,3 @@ const Player: React.FC<PlayerProps> = ({ song }) => {
 }
 
 export default Player
-
